@@ -12,12 +12,12 @@ Design and implement a minimal but working **operating system simulator** to dem
 A toy operating-system simulator with a cooperative scheduler, process table, syscalls, and an in-memory virtual filesystem.
 
 ### Key components
-- Main implementation: `os.py`
-- Test harness: `tests/test_smoke.py` (subprocess-based, black-box)
+- Main implementation: `Program.cs` (`Project.csproj`)
+- Test harness: `tests/test_smoke.sh` (subprocess-based, black-box)
 - Executable entrypoints: `run.sh`, `test.sh`, `Makefile`
 
 ## 4. Implementation details
-- Language/runtime: Python 3 (standard library)
+- Language/runtime: C# / .NET 10 (BCL only)
 - Approach: small, readable, dependency-light implementation suitable for coursework demonstration.
 - Deterministic demo output included for verification.
 
